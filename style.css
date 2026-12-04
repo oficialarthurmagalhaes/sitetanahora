@@ -663,6 +663,13 @@ button:focus-visible {
     color: var(--creme);
 }
 
+.rodape-datas {
+    margin-top: 6px;
+    text-align: center;
+    font-size: 13px;
+    color: var(--creme);
+}
+
 /*=========================================================
     Tablet (a partir de 600px)
 =========================================================*/
