@@ -672,6 +672,18 @@ button:focus-visible {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
+    /* Alinha nome, texto, foto e botões entre os cards da mesma linha */
+    .equipe-container-unico {
+        display: grid;
+        grid-template-rows: subgrid;
+        grid-row: span 4;
+        row-gap: 0;
+    }
+
+    .equipe-container-unico-botoes {
+        align-content: start;
+    }
+
     .parceiros-logo {
         width: 150px;
         height: 150px;
