@@ -511,7 +511,11 @@ button:focus-visible {
 }
 
 .equipe-container-unico-botao {
-    display: block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-weight: 700;
     flex: 1 1 0;
     min-width: 0;
     width: 100%;
@@ -529,8 +533,23 @@ button:focus-visible {
     background-color: #ff6b81;
 }
 
+.equipe-container-unico-botao:focus-visible {
+    outline: 3px solid #ff7197;
+    outline-offset: 2px;
+}
+
+.equipe-botao-icone {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
 .equipe-container-unico-botao-linkedin {
     background-color: #0a66c2;
+}
+
+.equipe-container-unico-botao-linkedin:hover {
+    background-color: #004182;
 }
 
 /*================
