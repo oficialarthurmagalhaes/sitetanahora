@@ -488,8 +488,7 @@ button:focus-visible {
     font-size: 15px;
     color: #595959;
     line-height: 1.45;
-    flex: 1 1 0;
-    min-width: 0;
+    flex: 1;
 }
 
 .equipe-container-unico-imagem {
