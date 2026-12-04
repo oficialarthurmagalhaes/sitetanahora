@@ -3,170 +3,232 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Um site teste para uma conquista pessoal de adquirir conhecimento em front end">
     <title>Tá na Hora! - App de Lembrete de Remédios para Idosos</title>
-    <link rel="shortcut icon" type="image/x-icon" href="assets/images/logo/logo_site.svg" /> <!--Logo na aba do navegador-->
-    <link rel="stylesheet" type="text/css" href="https://oficialarthurmagalhaes.github.io/sitetanahora/style.css"> <!--Link para o arquivo style.css-->
+    <meta name="description" content="Tá na Hora! é um aplicativo gratuito que lembra idosos de tomar os remédios certos na hora certa, com alarme, controle de água, receitas, consultas e botão SOS.">
+    <meta name="theme-color" content="#ff7197">
+    <link rel="canonical" href="https://tanahora.online/">
+
+    <!-- Pré-visualização ao compartilhar o link (WhatsApp, redes sociais) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:url" content="https://tanahora.online/">
+    <meta property="og:title" content="Tá na Hora! - Sua dose diária de cuidado">
+    <meta property="og:description" content="Aplicativo para lembrar idosos de tomar os remédios certos e na hora certa.">
+    <meta property="og:image" content="https://tanahora.online/assets/images/hero/Celular.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" type="image/svg+xml" href="assets/images/logo/logo_site.svg"> <!--Logo na aba do navegador-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Righteous&family=Sarala:wght@400;700&display=swap">
+    <link rel="stylesheet" href="style.css"> <!--Caminho relativo: funciona no Vercel e localmente-->
+    <script src="script.js" defer></script>
 </head>
 
 <body>
+    <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
     <!--Início do Cabeçalho-->
-    <header class="cabecalho">
-        <a href="index.html">
-            <img class="cabecalho-imagem" src="assets/images/logo/logo-branco.png" alt="Logo do Cabeçalho">
+    <header class="cabecalho" id="topo">
+        <a href="#topo" class="cabecalho-logo" aria-label="Tá na Hora! - voltar ao início">
+            <img class="cabecalho-imagem" src="assets/images/logo/logo-branco.png" alt="Tá na Hora!" width="250" height="150">
         </a>
-        <nav class="cabecalho-menu">
-            <a name="cabecalho"></a>
-            <a class="cabecalho-menu-item" href="index.html#recursos" >Recursos</a>
-            <a class="cabecalho-menu-item" href="index.html#visaogeral" >Visão Geral</a>
-            <a class="cabecalho-menu-item" href="index.html#equipe" >Equipe</a>
-            <a class="cabecalho-menu-item" href="index.html#patrocinadores" >Patrocinadores</a>
+
+        <!--Botão do menu: aparece só no celular-->
+        <button class="cabecalho-botao-menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="cabecalho-menu" id="menu" aria-label="Menu principal">
+            <a class="cabecalho-menu-item" href="#recursos">Recursos</a>
+            <a class="cabecalho-menu-item" href="#como-funciona">Como Funciona</a>
+            <a class="cabecalho-menu-item" href="#visaogeral">Visão Geral</a>
+            <a class="cabecalho-menu-item" href="#equipe">Equipe</a>
+            <a class="cabecalho-menu-item" href="#patrocinadores">Patrocinadores</a>
+            <a class="cabecalho-menu-item cabecalho-menu-destaque" href="#rodape">Contato</a>
         </nav>
     </header>
     <!--Fim do Cabeçalho-->
 
     <!--Início do Conteúdo do App-->
-    <main class="conteudo">
+    <main class="conteudo" id="conteudo">
         <!--Início do 1º Conteúdo - Frase de efeito, botão e imagem-->
         <section class="conteudo-principal">
             <div class="conteudo-principal-escrito">
-               <h1 class="conteudo-principal-escrito-titulo">Sua dose diária<br>de cuidado.</h1>
-               <h2 class="conteudo-principal-escrito-subtitulo">Aplicativo para lembrar de tomar seus remédios<br>certos e na hora certa!</h2>
-               <button class="conteudo-principal-escrito-botao"><a href="index.html#rodape">Contate-nos!</a></button>
+                <h1 class="conteudo-principal-escrito-titulo">Sua dose diária<br>de cuidado.</h1>
+                <p class="conteudo-principal-escrito-subtitulo">Aplicativo para lembrar de tomar seus remédios certos e na hora certa!</p>
+                <div class="conteudo-principal-botoes">
+                    <a class="botao-principal" href="#rodape">Contate-nos!</a>
+                    <a class="botao-secundario" href="#recursos">Conheça os recursos</a>
+                </div>
             </div>
-            <img class="conteudo-principal-imagem" src="assets/images/hero/Celular.png" alt="Telas Home e de alarme do App">
+            <img class="conteudo-principal-imagem" src="assets/images/hero/Celular.png" alt="Telas inicial e de alarme do app Tá na Hora! em um celular" width="794" height="693">
         </section>
         <!--Fim do 1° Conteúdo-->
-            
+
         <!--Início de Recursos-->
         <section id="recursos" class="recursos">
-            <div class="recursos-escrito">
-                <h3 class="recursos-escrito-titulo">Recursos</h3>
-                <h4 class="recursos-escrito-subtitulo">Tudo o que você precisa no alcance da ponta dos seus dedos</h4>
+            <div class="secao-escrito">
+                <h2 class="secao-escrito-titulo">Recursos</h2>
+                <p class="secao-escrito-subtitulo">Tudo o que você precisa no alcance da ponta dos seus dedos</p>
             </div>
-            
+
             <div class="recursos-container"> <!--Alinha os blocos de recursos-->
                 <!--Início de um Recurso-->
-                <div class="recursos-container-unico">
-                    <img src="assets/images/hero/sos.png">
+                <article class="recursos-container-unico">
+                    <img src="assets/images/hero/sos.png" alt="" width="60" height="60" loading="lazy">
                     <h3>Botão S.O.S</h3>
-                    <p>Esse recurso funcionará como alerta para quando o usuário estiver passando mal e servirá para avisar a emergência ou pessoas próximas.</p>
-                </div>
+                    <p>Em caso de mal-estar, um toque avisa os contatos de emergência com a sua localização e liga direto para o SAMU (192).</p>
+                </article>
                 <!--Fim de um recurso-->
 
                 <!--Início de um Recurso-->
-                <div class="recursos-container-unico">
-                    <img src="assets/images/hero/FrascoDeRemedios.png">
+                <article class="recursos-container-unico">
+                    <img src="assets/images/hero/FrascoDeRemedios.png" alt="" width="60" height="60" loading="lazy">
                     <h3>Meus Remédios</h3>
-                    <p>Mostrará ao usuário quais os remédios, a quantidade e o horário que eles devem ser ingeridos, acompanhados de fotos dos respectivos remédios.</p>
-                </div>
+                    <p>Mostra quais remédios tomar, a quantidade e o horário, com alarme que toca mesmo com o celular bloqueado e controle do estoque.</p>
+                </article>
                 <!--Fim de um recurso-->
 
                 <!--Início de um Recurso-->
-                <div class="recursos-container-unico">
-                    <img src="assets/images/hero/receita.png">
+                <article class="recursos-container-unico">
+                    <img src="assets/images/hero/receita.png" alt="" width="60" height="60" loading="lazy">
                     <h3>Minhas Receitas</h3>
-                    <p>As receitas digitalizadas poderão ficar salvas no perfil do paciente, possibilitando-o verificá-las ou também
-                        apresentá-las para outros médicos, caso seja necessário.</p>
-                </div>
+                    <p>As receitas ficam salvas no perfil do paciente, possibilitando verificá-las ou apresentá-las para outros médicos, caso seja necessário.</p>
+                </article>
+                <!--Fim de um recurso-->
+
                 <!--Início de um Recurso-->
-                <div class="recursos-container-unico">
-                    <img src="assets/images/hero/calendarioColorido.png">
+                <article class="recursos-container-unico">
+                    <img src="assets/images/hero/calendarioColorido.png" alt="" width="60" height="60" loading="lazy">
                     <h3>Calendário</h3>
-                    <p>Irá mostrar as datas e os horários dos remédios e as informações para o retorno da consulta.</p>
-                </div>
+                    <p>Guarda as datas das consultas e retornos e avisa na véspera e duas horas antes de cada uma.</p>
+                </article>
                 <!--Fim de um recurso-->
 
                 <!--Início de um Recurso-->
-                <div class="recursos-container-unico">
-                    <img src="assets/images/hero/agua-potavelColorida.png">
+                <article class="recursos-container-unico">
+                    <img src="assets/images/hero/agua-potavelColorida.png" alt="" width="60" height="60" loading="lazy">
                     <h3>Meta Diária</h3>
-                    <p>Lembrete de beber água ou outras metas de acordo com a necessidade do usuário.</p>
-                </div>
+                    <p>Registre cada copo de água com um toque e acompanhe a meta do dia, além de uma rotina leve de exercícios.</p>
+                </article>
                 <!--Fim de um recurso-->
 
                 <!--Início de um Recurso-->
-                <div class="recursos-container-unico">
-                    <img src="assets/images/hero/suporte-ao-cliente.png">
-                    <h3>Tirar Dúvidas</h3>
-                    <p>Tire dúvidas com o auxílio de um chatbot ou, dependendo da pergunta, consulte diretamente com um atendente humano.</p>
-                </div>
+                <article class="recursos-container-unico">
+                    <img src="assets/images/hero/medicine.png" alt="" width="60" height="60" loading="lazy">
+                    <h3>Histórico e Relatório</h3>
+                    <p>Veja se tomou tudo certo nos últimos dias e gere um relatório em PDF para levar na próxima consulta.</p>
+                </article>
                 <!--Fim de um recurso-->
 
+                <!--Início de um Recurso-->
+                <article class="recursos-container-unico">
+                    <img src="assets/images/hero/suporte-ao-cliente.png" alt="" width="60" height="60" loading="lazy">
+                    <h3>Tirar Dúvidas</h3>
+                    <p>Central de ajuda com as dúvidas mais comuns e contato direto com a nossa equipe.</p>
+                </article>
+                <!--Fim de um recurso-->
+
+                <!--Início de um Recurso-->
+                <article class="recursos-container-unico">
+                    <svg class="recursos-icone" viewBox="0 0 24 24" aria-hidden="true"><path fill="#ff7197" d="M12 4a4 4 0 0 1 4 4a4 4 0 0 1-4 4a4 4 0 0 1-4-4a4 4 0 0 1 4-4m0 10c4.42 0 8 1.79 8 4v2H4v-2c0-2.21 3.58-4 8-4Z"/><path fill="#081828" d="M19 3h2v2h2v2h-2v2h-2V7h-2V5h2V3Z"/></svg>
+                    <h3>Acessível</h3>
+                    <p>Letras que podem ser aumentadas, alto contraste, botões grandes e compatível com leitores de tela.</p>
+                </article>
+                <!--Fim de um recurso-->
+            </div>
+        </section>
+        <!--Fim de Recursos-->
+
+        <!--Início de Como Funciona-->
+        <section id="como-funciona" class="como-funciona">
+            <div class="secao-escrito">
+                <h2 class="secao-escrito-titulo secao-escrito-titulo-claro">Como Funciona</h2>
+                <p class="secao-escrito-subtitulo secao-escrito-subtitulo-claro">Simples como deve ser</p>
             </div>
 
+            <ol class="como-funciona-container">
+                <li class="como-funciona-passo">
+                    <img src="assets/images/hero/TelaHome.png" alt="Tela inicial do app com os botões Meus Remédios, Minhas Receitas, Calendário e Falar com Atendente" width="414" height="736" loading="lazy">
+                    <h3><span>1</span> Cadastre</h3>
+                    <p>Informe o nome do remédio, a dose e de quantas em quantas horas tomar.</p>
+                </li>
+                <li class="como-funciona-passo">
+                    <img src="assets/images/hero/TelaAlarme.png" alt="Tela de alarme mostrando o horário e o remédio a ser tomado" width="414" height="736" loading="lazy">
+                    <h3><span>2</span> Receba o alarme</h3>
+                    <p>Na hora certa o celular toca e mostra qual remédio tomar e quanto.</p>
+                </li>
+                <li class="como-funciona-passo">
+                    <img src="assets/images/hero/TelaMetaDiaria.png" alt="Tela de meta diária de água" width="414" height="736" loading="lazy">
+                    <h3><span>3</span> Confirme e acompanhe</h3>
+                    <p>Deslize para confirmar que tomou e acompanhe sua rotina de água e exercícios.</p>
+                </li>
+            </ol>
         </section>
-        <!--Fim de Recursos--> 
+        <!--Fim de Como Funciona-->
 
         <!--Início de Visão Geral-->
         <section id="visaogeral" class="visaogeral">
-            <h3>Visão Geral</h3>
+            <h2>Visão Geral</h2>
             <p>'Tá na Hora!' é um aplicativo de lembrete de remédios, que irá auxiliar as pessoas que possuem
                 mais experiência que todos: os Idosos! Servirá para lembrá-los e indicá-los os remédios que devem ser tomados e seus respectivos
-                horários, evitando assim a ingestão de um remédio errado que consequentemente o levaria a problemas de saúde. 
+                horários, evitando assim a ingestão de um remédio errado que consequentemente o levaria a problemas de saúde.
             </p>
         </section>
         <!--Fim de Visão Geral-->
 
         <!--Início de Equipe-->
         <section id="equipe" class="equipe">
-            <div class="equipe-escrito">
-                <h4 class="equipe-escrito-titulo1">Equipe</h3>
-                <h3 class="equipe-escrito-titulo2">Integrantes</h2>
-                <p class="equipe-escrito-subtitulo">Os responsáveis pela criação e desenvolvimento do projeto.
+            <div class="secao-escrito">
+                <h2 class="secao-escrito-titulo">Equipe</h2>
+                <p class="secao-escrito-subtitulo">Integrantes</p>
+                <p class="secao-escrito-descricao">Os responsáveis pela criação e desenvolvimento do projeto.</p>
             </div>
 
             <div class="equipe-container"> <!--Alinha os blocos de equipe-->
                 <!--Início de um integrante-->
-                <div class="equipe-container-unico">
-                    <h4>Arthur Magalhães</h4>
+                <article class="equipe-container-unico">
+                    <h3>Arthur Magalhães</h3>
                     <p>Aluno do IFTO, cursando o 3º ano do ensino técnico integrado em Informática</p>
                     <div class="equipe-container-unico-imagem">
-                        <img src="assets/images/persons/ArthurMagalhaes.jpg" alt="">
+                        <img src="assets/images/persons/ArthurMagalhaes.jpg" alt="Foto de Arthur Magalhães" width="633" height="750" loading="lazy">
                     </div>
-                    <div class="equipe-container-unico-botao">   
-                        <a href="http://lattes.cnpq.br/4901610571932266" class="botao" target="_blank">Lattes</a>
-                    </div>
-                </div>
+                    <a href="http://lattes.cnpq.br/4901610571932266" class="equipe-container-unico-botao" target="_blank" rel="noopener">Lattes</a>
+                </article>
                 <!--Fim de um integrante-->
 
                 <!--Início de um integrante-->
-                <div class="equipe-container-unico">
-                    <h4>Evelyn Dias</h4>
+                <article class="equipe-container-unico">
+                    <h3>Evelyn Dias</h3>
                     <p>Aluna do IFTO, cursando o 2º ano do ensino técnico integrado em Informática</p>
                     <div class="equipe-container-unico-imagem">
-                        <img src="assets/images/persons/EvelynDias.jpg" alt="">
+                        <img src="assets/images/persons/EvelynDias.jpg" alt="Foto de Evelyn Dias" width="750" height="750" loading="lazy">
                     </div>
-                    <div class="equipe-container-unico-botao">   
-                        <a href="http://lattes.cnpq.br/3539469579741963" class="botao" target="_blank">Lattes</a>
-                    </div>
-                </div>
+                    <a href="http://lattes.cnpq.br/3539469579741963" class="equipe-container-unico-botao" target="_blank" rel="noopener">Lattes</a>
+                </article>
                 <!--Fim de um integrante-->
 
                 <!--Início de um integrante-->
-                <div class="equipe-container-unico">
-                    <h4>Maria Clara Alves</h4>
+                <article class="equipe-container-unico">
+                    <h3>Maria Clara Alves</h3>
                     <p>Aluna do IFTO, cursando o 3º ano do ensino técnico integrado em Informática</p>
                     <div class="equipe-container-unico-imagem">
-                        <img src="assets/images/persons/MariaClaraAlves.jpg" alt="">
+                        <img src="assets/images/persons/MariaClaraAlves.jpg" alt="Foto de Maria Clara Alves" width="750" height="751" loading="lazy">
                     </div>
-                    <div class="equipe-container-unico-botao">   
-                        <a href="http://lattes.cnpq.br/1094945502500220" class="botao" target="_blank">Lattes</a>
-                    </div>
-                </div>
+                    <a href="http://lattes.cnpq.br/1094945502500220" class="equipe-container-unico-botao" target="_blank" rel="noopener">Lattes</a>
+                </article>
                 <!--Fim de um integrante-->
 
                 <!--Início de um integrante-->
-                <div class="equipe-container-unico">
-                    <h4>Yasmin Braga</h4>
+                <article class="equipe-container-unico">
+                    <h3>Yasmin Braga</h3>
                     <p>Aluna do IFTO, cursando o 2º ano do ensino técnico integrado em Meio Ambiente</p>
                     <div class="equipe-container-unico-imagem">
-                        <img src="assets/images/persons/YasminBraga.jpeg" alt="">
+                        <img src="assets/images/persons/YasminBraga.jpeg" alt="Foto de Yasmin Braga" width="588" height="828" loading="lazy">
                     </div>
-                    <div class="equipe-container-unico-botao">   
-                        <a href="http://lattes.cnpq.br/6636876376063113" class="botao" target="_blank">Lattes</a>
-                    </div>
-                </div>
+                    <a href="http://lattes.cnpq.br/6636876376063113" class="equipe-container-unico-botao" target="_blank" rel="noopener">Lattes</a>
+                </article>
                 <!--Fim de um integrante-->
             </div>
         </section>
@@ -174,62 +236,48 @@
 
         <!--Início de Como Surgiu-->
         <section id="comosurgiu" class="comosurgiu">
-            <div class="comosurgiu-escrito">
-                <h3 class="comosurgiu-escrito-titulo">Como Surgiu?</h3>
-                <p class="comosurgiu-escrito-paragrafo">Surgiu após a equipe idealizar uma solução inovadora de acordo com o tema biotecnologia e levar o 1º lugar
-                 no Ideathon, evento do ETIVA realizado no IFTO - Campus Paraíso. 
-                </p>
-            </div>
+            <h2>Como Surgiu?</h2>
+            <p>Surgiu após a equipe idealizar uma solução inovadora de acordo com o tema biotecnologia e levar o 1º lugar
+                no Ideathon, evento do ETIVA realizado no IFTO - Campus Paraíso.
+            </p>
         </section>
         <!--Fim de Como Surgiu-->
 
         <!--Início de apoio-->
-        <section id="apoio" class="apoio">
-            <div class="apoio-escrito">
-                <h3 class="apoio-escrito-titulo">Apoio:</h3>
-            </div>
-
-            <div class="apoio-container">
-                <a href="#">
-                <img src="assets/images/support/logo-ETIVA.png" alt="ETIVA">
-                </a>
-
-                <a href="http://www.ifto.edu.br/" target="_blank">
-                <img src="assets/images/support/IFTO_logo_vertical.png" alt="IFTO">
+        <section id="apoio" class="parceiros">
+            <h2 class="parceiros-titulo">Apoio:</h2>
+            <div class="parceiros-container">
+                <span class="parceiros-logo">
+                    <img src="assets/images/support/logo-ETIVA.png" alt="ETIVA" width="142" height="64" loading="lazy">
+                </span>
+                <a class="parceiros-logo" href="http://www.ifto.edu.br/" target="_blank" rel="noopener">
+                    <img src="assets/images/support/IFTO_logo_vertical.png" alt="IFTO - Instituto Federal do Tocantins" width="1200" height="1030" loading="lazy">
                 </a>
             </div>
         </section>
         <!--Fim de apoio-->
 
         <!--Início de Patrocinadores-->
-        <section id="patrocinadores" class="patrocinadores">
-            <div class="patrocinadores-escrito">
-                <h3 class="patrocinadores-escrito-titulo">Patrocinadores:</h3>
-            </div>
-
-            <div class="patrocinadores-container">
-                <a href="https://www.crptecnologia.com.br/" target="_blank">
-                <img src="assets/images/sponsors/logo-crp.png" alt="CRP Tecnologia">
+        <section id="patrocinadores" class="parceiros">
+            <h2 class="parceiros-titulo">Patrocinadores:</h2>
+            <div class="parceiros-container">
+                <a class="parceiros-logo" href="https://www.crptecnologia.com.br/" target="_blank" rel="noopener">
+                    <img src="assets/images/sponsors/logo-crp.png" alt="CRP Tecnologia" width="400" height="400" loading="lazy">
                 </a>
-
-                <a href="https://dix.digital/" target="_blank">
-                <img src="assets/images/sponsors/logo-dixdigital.png" alt="Dix Digital">
+                <a class="parceiros-logo" href="https://dix.digital/" target="_blank" rel="noopener">
+                    <img src="assets/images/sponsors/logo-dixdigital.png" alt="Dix Digital" width="500" height="500" loading="lazy">
                 </a>
-
-                <a href="https://jasoninfo.com.br/" target="_blank">
-                <img src="assets/images/sponsors/logo-jasoninfo.png" alt="Jasoninfo">
+                <a class="parceiros-logo" href="https://jasoninfo.com.br/" target="_blank" rel="noopener">
+                    <img src="assets/images/sponsors/logo-jasoninfo.png" alt="Jasoninfo" width="469" height="582" loading="lazy">
                 </a>
-
-                <a href="https://sebrae.com.br/sites/PortalSebrae" target="_blank">
-                <img src="assets/images/sponsors/logo-sebrae.png" alt="SEBRAE">
+                <a class="parceiros-logo" href="https://sebrae.com.br/sites/PortalSebrae" target="_blank" rel="noopener">
+                    <img src="assets/images/sponsors/logo-sebrae.png" alt="SEBRAE" width="500" height="323" loading="lazy">
                 </a>
-
-                <a href="https://tonolucro.com/" target="_blank">
-                <img src="assets/images/sponsors/logo-tonolucro.png" alt="Tonolucro">
+                <a class="parceiros-logo" href="https://tonolucro.com/" target="_blank" rel="noopener">
+                    <img src="assets/images/sponsors/logo-tonolucro.png" alt="Tonolucro" width="301" height="181" loading="lazy">
                 </a>
-
-                <a href="https://www.umbler.com/br" target="_blank">
-                <img src="assets/images/sponsors/logo-umbler.png" alt="Umbler">
+                <a class="parceiros-logo" href="https://www.umbler.com/br" target="_blank" rel="noopener">
+                    <img src="assets/images/sponsors/logo-umbler.png" alt="Umbler" width="918" height="252" loading="lazy">
                 </a>
             </div>
         </section>
@@ -239,8 +287,15 @@
 
     <!--Início do Rodapé-->
     <footer id="rodape" class="rodape">
-            <img class="rodape-imagem" src="assets/images/logo/logo-branco.png" alt="Imagem do rodapé">
-            <a class="rodape-email"><strong>Email:</strong> oficialtanahora.contato@gmail.com</a>
+        <div class="rodape-conteudo">
+            <img class="rodape-imagem" src="assets/images/logo/logo-branco.png" alt="Tá na Hora!" width="250" height="150" loading="lazy">
+            <div class="rodape-contato">
+                <h2>Fale com a gente</h2>
+                <a class="rodape-email" href="mailto:oficialtanahora.contato@gmail.com"><strong>Email:</strong> oficialtanahora.contato@gmail.com</a>
+                <a class="rodape-link" href="https://github.com/oficialarthurmagalhaes/tanahora-app" target="_blank" rel="noopener">Código do app no GitHub</a>
+            </div>
+        </div>
+        <p class="rodape-copyright">© <span id="ano">2026</span> Tá na Hora! • Projeto desenvolvido no IFTO - Campus Paraíso do Tocantins</p>
     </footer>
     <!--Final do Rodapé-->
 </body>
